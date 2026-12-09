@@ -357,8 +357,7 @@ function ReservationModal({
                                     {nights > 0 && `${nights} ${nights === 1 ? "noite" : "noites"} · `}
                                     Check-in às 14h e check-out às 12h.
                                 </p>
-                            </fieldset> (opcional)
-
+                            </fieldset>
                             <fieldset>
                                 <legend className={legendClass}>Para surpreender</legend>
                                 <div className={`grid gap-3 ${highlightBasket ? "sm:grid-cols-2" : "sm:grid-cols-3"}`}>
