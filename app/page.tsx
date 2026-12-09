@@ -1,4 +1,5 @@
 import Header from "./components/header";
+import ReservationProvider from "./components/reservation/ReservationProvider";
 import Footer from "./components/Footer";
 import HeroSection from "./pages/HeroSection";
 import SpacesSection from "./pages/SpacesSection";
@@ -8,22 +9,24 @@ import ContactSection from "./pages/ContactSection";
 
 export default function Home() {
   return (
-    <div style={{ backgroundColor: "#1F0905" }}>
-      <Header />
-      <HeroSection />
-      <SpacesSection />
+    <ReservationProvider>
+      <div style={{ backgroundColor: "#1F0905" }}>
+        <Header />
+        <HeroSection />
+        <SpacesSection />
 
-      <div className="flex flex-col">
-        <div className="order-2 lg:order-1">
-          <SurpriseSection />
+        <div className="flex flex-col">
+          <div className="order-2 lg:order-1">
+            <SurpriseSection />
+          </div>
+          <div className="order-1 lg:order-2">
+            <TrailsAndBookingSection />
+          </div>
         </div>
-        <div className="order-1 lg:order-2">
-          <TrailsAndBookingSection />
-        </div>
+
+        <ContactSection />
+        <Footer />
       </div>
-
-      <ContactSection />
-      <Footer />
-    </div>
+    </ReservationProvider>
   );
 }

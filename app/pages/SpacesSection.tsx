@@ -10,12 +10,11 @@ import ImageSlideshow from "../components/ImageSlideshow";
 import PhotoGallery from "../components/PhotoGallery";
 import { Reveal, Stagger } from "../lib/motion";
 import SunRow from "../components/SunRow";
+import ReserveButton from "../components/reservation/ReserveButton";
+import type { CabinId } from "../components/reservation/reservationData";
 
 const MAIN_INTERVAL = 4000;
 const DETAIL_INTERVAL = 5000;
-
-const WHATSAPP_URL =
-    "https://wa.me/5541996262562?text=Olá!%20Gostaria%20de%20mais%20informações.";
 
 const spacesData = [
     {
@@ -133,25 +132,13 @@ export default function SpacesSection() {
                                             >
                                                 {isEven ? (
                                                     <>
-                                                        <Button
-                                                            href={WHATSAPP_URL}
-                                                            target="_blank"
-                                                            rel="noopener noreferrer"
-                                                        >
-                                                            Fazer reserva
-                                                        </Button>
+                                                        <ReserveButton cabin={cabana.id as CabinId} />
                                                         <div className="h-14 w-[1px] bg-[#E1D5BF]" />
                                                     </>
                                                 ) : (
                                                     <>
                                                         <div className="h-14 w-[1px] bg-[#E1D5BF]" />
-                                                        <Button
-                                                            href={WHATSAPP_URL}
-                                                            target="_blank"
-                                                            rel="noopener noreferrer"
-                                                        >
-                                                            Fazer reserva
-                                                        </Button>
+                                                        <ReserveButton cabin={cabana.id as CabinId} />
                                                     </>
                                                 )}
                                             </Reveal>
@@ -183,13 +170,7 @@ export default function SpacesSection() {
                                                 </Reveal>
 
                                                 <Reveal className="flex flex-row gap-3 mt-4">
-                                                    <Button
-                                                        href={WHATSAPP_URL}
-                                                        target="_blank"
-                                                        rel="noopener noreferrer"
-                                                    >
-                                                        Fazer reserva
-                                                    </Button>
+                                                    <ReserveButton cabin={cabana.id as CabinId} />
                                                     <Button onClick={() => setGalleryId(cabana.id)}>
                                                         Ver fotos
                                                     </Button>

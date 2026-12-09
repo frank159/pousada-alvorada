@@ -11,7 +11,7 @@ import {
 } from "framer-motion";
 import Title from "../components/Title";
 import Text from "../components/Text";
-import Button from "../components/Button";
+import ReserveButton from "../components/reservation/ReserveButton";
 import { Reveal, Stagger, CurtainImage, useMotion } from "../lib/motion";
 
 const title =
@@ -94,13 +94,7 @@ export default function SurpriseSection() {
                     </div>
 
                     <Reveal className="w-fit">
-                        <Button
-                            href='https://wa.me/5541996262562?text=Olá!%20Gostaria%20de%20mais%20informações.'
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Encomendar cesta
-                        </Button>
+                        <ReserveButton basket>Encomendar cesta</ReserveButton>
                     </Reveal>
                 </Stagger>
 
@@ -147,13 +141,7 @@ export default function SurpriseSection() {
                             </div>
 
                             <Reveal className="mt-4">
-                                <Button
-                                    href='https://wa.me/5541996262562?text=Olá!%20Gostaria%20de%20mais%20informações.'
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                >
-                                    Encomendar cesta
-                                </Button>
+                                <ReserveButton basket>Encomendar cesta</ReserveButton>
                             </Reveal>
                         </Stagger>
                     </div>
