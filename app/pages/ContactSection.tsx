@@ -50,7 +50,7 @@ export default function ContactSection() {
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            Entrar em contato
+                            Dúvidas? Entrar em contato
                         </Button>
                     </Reveal>
                 </Stagger>
